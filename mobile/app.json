@@ -10,9 +10,12 @@
       "backgroundColor": "#09090b"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yasiryusufsevgili.devpulse"
     },
     "android": {
+      "package": "com.yasiryusufsevgili.devpulse",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#09090b",
         "foregroundImage": "./assets/android-icon-foreground.png",
