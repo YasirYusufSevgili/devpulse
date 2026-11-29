@@ -62,3 +62,27 @@ npm run dev
 ```
 
 Tarayıcıda `http://localhost:3000` adresini açın.
+
+---
+
+## Mobil Uygulama (React Native / Expo Go)
+
+`mobile/` klasöründe aynı Supabase arka ucunu paylaşan yerel (native) iOS ve Android uygulaması bulunur.
+
+### 1. Ortam Değişkenlerini Hazırlayın
+
+```bash
+cd mobile
+cp .env.example .env
+```
+
+`mobile/.env` dosyasına `EXPO_PUBLIC_SUPABASE_URL` ve `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` değerlerinizi girin.
+
+### 2. Bağımlılıkları Yükleyin ve Expo'yu Başlatın
+
+```bash
+npm install
+npx expo start
+```
+
+Telefonunuza **Expo Go** uygulamasını yükleyip terminaldeki QR kodu okutarak iOS veya Android cihazınızda doğrudan çalıştırabilirsiniz.
