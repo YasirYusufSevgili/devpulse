@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import {
   Activity,
   ArrowRight,
@@ -20,7 +19,6 @@ import { SupabaseSetupNotice } from "@/components/SupabaseSetupNotice";
 import { cn } from "@/lib/utils";
 
 export default function RegisterPage() {
-  const router = useRouter();
   const configured = isSupabaseConfigured();
 
   const [email, setEmail] = useState("");
@@ -78,8 +76,7 @@ export default function RegisterPage() {
     }
 
     if (data.session) {
-      router.push("/dashboard");
-      router.refresh();
+      window.location.assign("/dashboard");
       return;
     }
 

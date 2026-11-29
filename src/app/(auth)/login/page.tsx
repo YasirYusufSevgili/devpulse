@@ -2,14 +2,13 @@
 
 import { Suspense, useState } from "react";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { Activity, ArrowRight, Loader2, Lock, Mail } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { SupabaseSetupNotice } from "@/components/SupabaseSetupNotice";
 
 function LoginForm() {
-  const router = useRouter();
   const searchParams = useSearchParams();
   const nextPath = searchParams.get("next") || "/dashboard";
   const configured = isSupabaseConfigured();
@@ -45,8 +44,7 @@ function LoginForm() {
       return;
     }
 
-    router.push(nextPath.startsWith("/") ? nextPath : "/dashboard");
-    router.refresh();
+    window.location.assign(nextPath.startsWith("/") ? nextPath : "/dashboard");
   }
 
   return (
