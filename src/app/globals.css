@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #09090b;
+  color: #f4f4f5;
+  min-height: 100%;
+}
+
+/* Custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Markdown notes typography inside Study Logs */
+.devpulse-prose {
+  color: #d4d4d8;
+  font-size: 0.925rem;
+  line-height: 1.65;
+}
+
+.devpulse-prose h1,
+.devpulse-prose h2,
+.devpulse-prose h3 {
+  color: #fafafa;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.devpulse-prose h1 {
+  font-size: 1.2rem;
+}
+
+.devpulse-prose h2 {
+  font-size: 1.05rem;
+}
+
+.devpulse-prose h3 {
+  font-size: 0.95rem;
+}
+
+.devpulse-prose p {
+  margin-bottom: 0.65rem;
+}
+
+.devpulse-prose ul,
+.devpulse-prose ol {
+  margin-left: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.devpulse-prose ul {
+  list-style-type: disc;
+}
+
+.devpulse-prose ol {
+  list-style-type: decimal;
+}
+
+.devpulse-prose li {
+  margin-bottom: 0.25rem;
+}
+
+.devpulse-prose code {
+  background-color: #27272a;
+  color: #34d399;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.devpulse-prose pre {
+  background-color: #09090b;
+  border: 1px solid #27272a;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  margin-bottom: 0.75rem;
+}
+
+.devpulse-prose pre code {
+  background-color: transparent;
+  color: #e4e4e7;
+  padding: 0;
+}
+
+.devpulse-prose blockquote {
+  border-left: 2px solid #6366f1;
+  padding-left: 0.75rem;
+  color: #a1a1aa;
+  margin: 0.75rem 0;
+}
+
+.devpulse-prose a {
+  color: #10b981;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.devpulse-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.devpulse-prose th,
+.devpulse-prose td {
+  border: 1px solid #27272a;
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.devpulse-prose th {
+  background-color: #27272a;
+  color: #fafafa;
+}
